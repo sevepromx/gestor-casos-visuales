@@ -6,7 +6,7 @@ Este proyecto es un CMS de casos de estudio visuales construido con Vue.js 3, Ex
 
 Haga clic en el botón para desplegar su propia copia en Render:
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/sevepromx/visual-case-study-cms)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/sevepromx/gestor-casos-visuales)
 
 ## Requisitos de entorno
 
@@ -22,8 +22,8 @@ PORT=5000
 
 1. Clona este repositorio:
    ```
-   git clone https://github.com/sevepromx/visual-case-study-cms.git
-   cd visual-case-study-cms
+   git clone https://github.com/sevepromx/gestor-casos-visuales.git
+   cd gestor-casos-visuales
    ```
 
 2. Instala dependencias en el backend y frontend:
